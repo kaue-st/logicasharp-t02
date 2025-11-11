@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaue.asantos5\\source\\repos\\matematica\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{864A05C2-15D1-4F5F-BA03-EEA83E9D377E}|matematica\\matematica.csproj|c:\\users\\kaue.asantos5\\source\\repos\\matematica\\matematica\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{864A05C2-15D1-4F5F-BA03-EEA83E9D377E}|matematica\\matematica.csproj|solutionrelative:matematica\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\kaue.asantos5\\source\\repos\\matematica\\matematica\\Test1.cs",
+              "RelativeDocumentMoniker": "matematica\\Test1.cs",
+              "ToolTip": "C:\\Users\\kaue.asantos5\\source\\repos\\matematica\\matematica\\Test1.cs",
+              "RelativeToolTip": "matematica\\Test1.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADMAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:39:45.035Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

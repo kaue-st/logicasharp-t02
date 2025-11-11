@@ -1,0 +1,5 @@
+C:\Users\kaue.asantos5\source\repos\matematica\matematica\obj\Debug\net8.0\matematica.csproj.AssemblyReference.cache
+C:\Users\kaue.asantos5\source\repos\matematica\matematica\obj\Debug\net8.0\matematica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaue.asantos5\source\repos\matematica\matematica\obj\Debug\net8.0\matematica.AssemblyInfoInputs.cache
+C:\Users\kaue.asantos5\source\repos\matematica\matematica\obj\Debug\net8.0\matematica.AssemblyInfo.cs
+C:\Users\kaue.asantos5\source\repos\matematica\matematica\obj\Debug\net8.0\matematica.csproj.CoreCompileInputs.cache
