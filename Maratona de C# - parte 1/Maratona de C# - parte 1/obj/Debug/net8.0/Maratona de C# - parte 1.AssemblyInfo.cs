@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Maratona de C# - parte 1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c036d0379c5c5e3d09c07f14b8ed3da6a6e3ad53")]
 [assembly: System.Reflection.AssemblyProductAttribute("Maratona de C# - parte 1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Maratona de C# - parte 1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,6 @@
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.csproj.AssemblyReference.cache
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.AssemblyInfoInputs.cache
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.AssemblyInfo.cs
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.csproj.CoreCompileInputs.cache
+C:\Users\kaue.asantos5\source\repos\maratona2\maratona2\obj\Debug\net8.0\maratona2.sourcelink.json

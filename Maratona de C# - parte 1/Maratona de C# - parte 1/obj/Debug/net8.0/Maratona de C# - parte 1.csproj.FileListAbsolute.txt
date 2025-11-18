@@ -1,0 +1,6 @@
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.csproj.AssemblyReference.cache
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.AssemblyInfoInputs.cache
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.AssemblyInfo.cs
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.csproj.CoreCompileInputs.cache
+C:\Users\kaue.asantos5\source\repos\Maratona de C# - parte 1\Maratona de C# - parte 1\obj\Debug\net8.0\Maratona de C# - parte 1.sourcelink.json
